@@ -34,8 +34,8 @@
 | macOS | [1.4.2](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.2) | macOS 13 以上，支援 Apple 晶片與 Intel | [安裝與使用](docs/guide-macos.md) |
 | Windows | [1.4.2](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.2) | Windows 10、11。64 位元與 32 位元的檔案不同，在安裝說明選 | [安裝與使用（Windows）](docs/guide-windows.md) |
 | Linux | [1.4.2](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.2) | x86_64。Ubuntu 24.04、26.04 與 Debian 13 用 `.deb` ，Fedora 43、44 用 `.rpm` ，其他發行版用 `.tar.gz` 。IBus 與 Fcitx5 都能用 | [安裝與使用（Linux）](docs/guide-linux.md) |
-| Android | [1.4.2](https://play.google.com/store/apps/details?id=studio.mosil.ime.zizai) | Android 8 以上 | 從 Google Play 安裝，打開字在照畫面上的步驟設定 |
-| iPhone、iPad | [1.4.2](https://apps.apple.com/tw/app/%E5%AD%97%E5%9C%A8-%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95/id6821223548) | iOS 17、iPadOS 17 以上 | 從 App Store 安裝，打開字在照畫面上的步驟設定 |
+| Android | [1.4.2](https://play.google.com/store/apps/details?id=studio.mosil.ime.zizai)（1.4.3 審查中） | Android 8 以上 | 從 Google Play 安裝，打開字在照畫面上的步驟設定 |
+| iPhone、iPad | [1.4.2](https://apps.apple.com/tw/app/%E5%AD%97%E5%9C%A8-%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95/id6821223548)（1.4.3 審查中） | iOS 17、iPadOS 17 以上 | 從 App Store 安裝，打開字在照畫面上的步驟設定 |
 
 注音打詞 1.4.0 起五個平台都有；首碼聯想與字彙建議 macOS、Windows、Linux 版有，手機版（Android、iPhone、iPad）沒有。
 
@@ -53,7 +53,7 @@ Windows 版與 Linux 版還沒有數位簽章，安裝前請先照安裝說明�
 - **資料更新**：字根表有更新時，在「字在設定」的首頁按「檢查更新」，下載資料更新檔，看過改了哪些字再套用，不必重裝字在。見 [安裝與使用](docs/guide-macos.md#版本與更新)。
 - **擴充與自訂**：支援 `.cin` 格式，可以補字、自訂輸入碼、停用不要的字。請使用你有權使用的 `.cin` 檔，匯入的字根表只供你自己使用。除了由全字庫開放資料轉出的倉頡形碼表，「字在」不附、也不提供下載任何第三方的字根表檔案。
 - **標點與符號**：按 `=` 再按一顆鍵，見 [符號字根表](docs/symbols.md)。
-- **打字不連網**：輸入法本體沒有連網的功能，也不保存打字紀錄：動態字序在這台裝置上記下你選過的每個字詞各選了幾次（單字所有打法共用一份）與調整過的候選位置，不記句子、前後文、時間；手機版另把注音打詞時一個字一個字選出來、詞庫沒有的詞記進「我的詞庫（注音詞）」，可以關掉。首碼聯想與字彙建議只在打字當下看你剛送出的幾個字，不存下來。只有在「字在設定」按「檢查更新」或下載資料更新檔時，才會連到 GitHub，不會自動連網，也不會送出你的任何資料。不放廣告、沒有追蹤，見 [隱私權政策](PRIVACY.md)。
+- **打字不連網**：輸入法本體沒有連網的功能，也不保存打字紀錄：動態字序在這台裝置上記下你選過的每個字詞各選了幾次（單字所有打法共用一份）與調整過的候選位置，不記句子、前後文、時間；手機版另把注音打詞時一個字一個字選出來、詞庫沒有的詞記進「我的詞庫（注音詞）」，可以關掉；1.4.3 起，手機版也記下表情符號與顏文字的常用、釘選與膚色，只存在手機或平板上。首碼聯想與字彙建議只在打字當下看你剛送出的幾個字，不存下來。只有在「字在設定」按「檢查更新」或下載資料更新檔時，才會連到 GitHub，不會自動連網，也不會送出你的任何資料。不放廣告、沒有追蹤，見 [隱私權政策](PRIVACY.md)。
 
 **備註**
 
@@ -83,6 +83,7 @@ macOS 見 [安裝與使用](docs/guide-macos.md)，Windows 見 [安裝與使用�
   - 教育部《[國語辭典簡編本](https://dict.concised.moe.edu.tw/)》與《[成語典](https://dict.idioms.moe.edu.tw/)》，著作人：教育部，依創用 CC「姓名標示－禁止改作 3.0 臺灣」（CC BY-ND 3.0 臺灣）授權條款使用，授權條款： https://creativecommons.org/licenses/by-nd/3.0/tw/ 。只取詞條與讀音兩個欄位，不含釋義、例句與其他內容。教育部未參與本產品，亦不代表其認可。
   - 國家教育研究院[樂詞網](https://terms.naer.edu.tw/)下載專區的詞彙包（教科書名詞、學術名詞、雙語詞彙與兩岸對照名詞），取得日期 2026-11-13，依國家教育研究院「[政府網站資料開放宣告](https://terms.naer.edu.tw/mysite/about/2/)」使用並註明出處；其中有些詞彙包是樂詞網收錄、以其他機關名義提供的名詞，一樣取自樂詞網並註明出處。另含[政府資料開放平臺](https://data.gov.tw/)上國家教育研究院的資料集（取得日期同上），此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。政府資料開放授權條款： https://data.gov.tw/license 。各資料集的顯名聲明見隨安裝檔附上的第三方授權聲明。只取中文名詞，已經篩選整理。國家教育研究院未參與本產品，亦不代表其認可。
   - twngrams（ https://huggingface.co/datasets/taiwan-corpora/twngrams ）的日常詞、使用的網站數與兩個詞前後相連的次數（字彙建議的排序用），以 CC0 1.0 釋出。
+- 表情符號（手機版 1.4.3 起）：Unicode Emoji 18.0 的表情符號清單（ `emoji-test.txt` ）與 Unicode CLDR 49 的正體中文、英文名稱與關鍵字，依 Unicode License v3 使用，授權全文隨 App 附上。顏文字由字在開發小組整理，沒有使用第三方資料。
 - 圖示裡的「字」：思源黑體 TC（SIL Open Font License 1.1）轉出的外框。
 - 其他第三方元件的授權聲明隨安裝檔附上。
 
