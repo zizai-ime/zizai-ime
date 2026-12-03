@@ -8,11 +8,11 @@
 
 ## 下載
 
-Windows 版的最新版本是 1.4.2，更新內容與 SHA-256 見 [字在 1.4.2](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.2)。
+Windows 版的最新版本是 1.4.4，更新內容與 SHA-256 見 [字在 1.4.4](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.4)。
 
 <p align="center">
-  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.2/ZiZai-Win-x64-1.4.2.zip"><img src="images/download-windows-x64.svg" width="187" height="76" alt="下載字在（Windows 10、11，64 位元）"></a>
-  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.2/ZiZai-Win-x86-1.4.2.zip"><img src="images/download-windows-x86.svg" width="187" height="76" alt="下載字在（Windows 10，32 位元）"></a>
+  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.4/ZiZai-Win-x64-1.4.4.zip"><img src="images/download-windows-x64.svg" width="187" height="76" alt="下載字在（Windows 10、11，64 位元）"></a>
+  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.4/ZiZai-Win-x86-1.4.4.zip"><img src="images/download-windows-x86.svg" width="187" height="76" alt="下載字在（Windows 10，32 位元）"></a>
 </p>
 
 - **64 位元**（大多數電腦）：Windows 10、11。32 位元的 App 也能用字在。
@@ -170,7 +170,7 @@ Windows 版 1.3.1 起有四種輸入法：大易、倉頡、標準注音，以�
 
 1.4.0 起，大易與標準注音（標準排列）有首碼聯想（預設開啟）與字彙建議（預設關閉）；1.4.2 起，倉頡與倚天 26 鍵排列也有。按法和 macOS 版相同，見 [首碼聯想](guide-macos.md#首碼聯想)、[字彙建議](guide-macos.md#字彙建議) 與 [字彙領域](guide-macos.md#字彙領域)。字在與任何輸入法廠商沒有合作或隸屬關係，也未經其背書。
 
-- **開關**：在「字在設定」的「輸入法」分頁、左側「字彙聯想」：首碼聯想、聯想提示、字彙建議、不顯示字彙建議的 App，以及字彙領域（預設只勾高中以下的教科書名詞）。
+- **開關**：在「字在設定」的「輸入法」分頁、左側「字彙聯想」：首碼聯想、聯想提示、字彙建議、不顯示字彙建議的 App，以及字彙領域（1.4.4 起的七份詞表預設都關閉；樂詞網領域預設只勾高中以下的教科書名詞）。
 - **字彙建議的小窗**：字在自己畫的，在游標下方。
 - **不顯示字彙建議的 App**：Windows 版照程式的執行檔名稱判斷，清單上顯示的是執行檔名稱，不是 App 的名稱。預設是常見的終端機程式，命令提示字元這類主控台視窗也不顯示。按「加入⋯」選要加的執行檔，「移除」拿掉選到的，「恢復預設」回到預設的清單。
 - **密碼欄位**：App 有正確而且即時地告訴輸入法那是密碼欄位時，首碼聯想與字彙建議停用、動態字序不記；App 沒有標示或告知得晚的時候分辨不出來。無痕或「不要學習」的欄位，兩個功能照常作用，但送出的字詞不記次數。
@@ -215,7 +215,7 @@ Windows 版 1.3.1 起，大易、倉頡、標準注音（含倚天 26 鍵排列�
    - **倉頡**：鍵盤對應圖；**組字時顯示候選預覽**、**使用全形標點**（都預設開啟），見「倉頡」；擴充字根表。
    - **標準注音**、**倚天 26 鍵**：兩種排列的鍵盤對應圖；「標準注音」子頁另有**注音打詞**（打詞／逐字，預設打詞，兩種排列共用）。見「標準注音」「倚天 26 鍵」「注音打詞」。
    - **共用設定**：**打錯時發出提示音**（預設開啟）；**只列出常用字集的字**（預設開啟），擴充 B 以後的罕用字不列入候選；**隱藏字型顯示不出來的字**（預設開啟）、**隱藏系統字型沒有的字**（預設關閉），見下一節。
-   - **字彙聯想**：首碼聯想、聯想提示、字彙建議、不顯示字彙建議的 App 與字彙領域，見「首碼聯想與字彙建議」。
+   - **字彙聯想**：首碼聯想、聯想提示、字彙建議、不顯示字彙建議的 App，以及字彙領域（七份詞表與樂詞網領域），見「首碼聯想與字彙建議」。
 
 ## 擴充區的字
 
