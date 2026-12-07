@@ -18,9 +18,9 @@
 
 ## 下載與核對
 
-Linux 版的最新版本是 1.4.4，更新內容與 SHA-256 見 [字在 1.4.4](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.4)。
+Linux 版的最新版本是 1.4.5，更新內容與 SHA-256 見 [字在 1.4.5](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.5)。
 
-1. 到 [字在 1.4.4](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.4) 下載。檔名裡有發行版的名稱：
+1. 到 [字在 1.4.5](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.5) 下載。檔名裡有發行版的名稱：
 
    | 發行版 | 格式 | 檔名裡的字 |
    |---|---|---|

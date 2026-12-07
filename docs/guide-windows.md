@@ -8,11 +8,11 @@
 
 ## 下載
 
-Windows 版的最新版本是 1.4.4，更新內容與 SHA-256 見 [字在 1.4.4](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.4)。
+Windows 版的最新版本是 1.4.5，更新內容與 SHA-256 見 [字在 1.4.5](https://github.com/zizai-ime/zizai-ime/releases/tag/v1.4.5)。
 
 <p align="center">
-  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.4/ZiZai-Win-x64-1.4.4.zip"><img src="images/download-windows-x64.svg" width="187" height="76" alt="下載字在（Windows 10、11，64 位元）"></a>
-  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.4/ZiZai-Win-x86-1.4.4.zip"><img src="images/download-windows-x86.svg" width="187" height="76" alt="下載字在（Windows 10，32 位元）"></a>
+  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.5/ZiZai-Win-x64-1.4.5.zip"><img src="images/download-windows-x64.svg" width="187" height="76" alt="下載字在（Windows 10、11，64 位元）"></a>
+  <a href="https://github.com/zizai-ime/zizai-ime/releases/download/v1.4.5/ZiZai-Win-x86-1.4.5.zip"><img src="images/download-windows-x86.svg" width="187" height="76" alt="下載字在（Windows 10，32 位元）"></a>
 </p>
 
 - **64 位元**（大多數電腦）：Windows 10、11。32 位元的 App 也能用字在。
