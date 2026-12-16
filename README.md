@@ -37,7 +37,7 @@
 | Android | [1.5.0](https://play.google.com/store/apps/details?id=studio.mosil.ime.zizai) | Android 8 以上 | 從 Google Play 安裝，打開字在照畫面上的步驟設定 |
 | iPhone、iPad | [1.5.0](https://apps.apple.com/tw/app/%E5%AD%97%E5%9C%A8-%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95/id6821223548) | iOS 17、iPadOS 17 以上 | 從 App Store 安裝，打開字在照畫面上的步驟設定 |
 
-注音打詞 1.4.0 起五個平台都有；首碼聯想與字彙建議 macOS、Windows、Linux 版有，手機版（Android、iPhone、iPad）沒有。
+注音打詞 1.4.0 起 macOS、Windows、Linux 版都有；手機版（Android、iPhone、iPad）1.4.0～1.4.5 也有，1.5.0 起改成整句連打；首碼聯想與字彙建議 macOS、Windows、Linux 版有，手機版（Android、iPhone、iPad）沒有。
 
 Windows 版與 Linux 版還沒有數位簽章，安裝前請先照安裝說明核對 SHA-256。Windows 會跳出安全警告；開了「智慧型應用程式控制」或由公司、學校管理的電腦，可能裝不起來，或裝好了也用不了字在。
 
