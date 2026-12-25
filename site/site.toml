@@ -82,3 +82,9 @@ source = "LICENSE.md"
 path = "terms/"
 title = "使用條款"
 description = "字在的使用條款：可以做與不可以做的事、隨附資料、資料更新檔、安全提示與不提供保證。"
+
+[[pages]]
+source = "docs/corrections.md"
+path = "corrections/"
+title = "更正說明"
+description = "字在的文件或聲明寫錯時，更正記在這一頁。"

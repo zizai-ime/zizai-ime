@@ -88,6 +88,7 @@ macOS 見 [安裝與使用](docs/guide-macos.md)，Windows 見 [安裝與使用�
 - 表情符號（手機版 1.4.3 起）：Unicode Emoji 18.0 的表情符號清單（ `emoji-test.txt` ）與 Unicode CLDR 49 的正體中文、英文名稱與關鍵字，依 Unicode License v3 使用，授權全文隨 App 附上。顏文字由字在開發小組整理，沒有使用第三方資料。
 - 圖示裡的「字」：思源黑體 TC（SIL Open Font License 1.1）轉出的外框。
 - 其他第三方元件的授權聲明隨安裝檔附上。
+- 已經發布的聲明有寫錯的地方，見 [更正說明](docs/corrections.md)。
 
 Apple 與 Apple 標誌是 Apple Inc. 在美國及其他國家和地區註冊的商標，App Store 是 Apple Inc. 的服務標誌。Google Play 和 Google Play 標誌是 Google LLC 的商標。
 
